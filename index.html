@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello, World — The Daily Hello</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="meta">
+      <span>Vol. I — No. 1</span>
+      <span id="date">Wednesday, December 2, 2026</span>
+      <span>Free of Charge</span>
+    </div>
+    <h1 class="nameplate">The Daily Hello</h1>
+    <p class="motto">All the greetings that are fit to print</p>
+  </header>
+
+  <main>
+    <article>
+      <p class="kicker">Breaking</p>
+      <h2 class="headline">Hello, World.</h2>
+      <p class="dek">A new website quietly enters the internet, greeting all who arrive with two simple words.</p>
+      <p class="byline">By <strong>The Editorial Desk</strong></p>
+
+      <div class="body">
+        <p><span class="dropcap">I</span>t began, as these things so often do, with a single line. No fanfare, no press release — only a modest page, typeset with care, declaring its existence to anyone willing to listen.</p>
+        <p>Observers note the restraint. There are no banners, no pop-ups, no carousels. Just type, whitespace, and a thin rule or two, in the tradition of the printed page.</p>
+        <blockquote>“Hello, world.”<cite>— Every programmer, at some point</cite></blockquote>
+        <p>Whether the page will grow into something larger remains to be seen. For now, it is content simply to say hello.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 The Daily Hello · Printed on the web</p>
+  </footer>
+
+  <script>
+    document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', {
+      weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+    });
+  </script>
+</body>
+</html>
